@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.show_password{
+    width: auto;
+    height: auto;
+    background: #a7a6a6;
+    padding: 40px 0;
+    text-align: center;
+}
+.show_password h2{
+    font-size: 29px;
+    color: rgb(53, 52, 52);
+    padding: 20px;
+}
+.line{
+    border-top: 1px solid rgb(31, 31, 31);
+    width: 400px;
+    height: 20px;
+    display: block;
+    padding: 20px 0;
+}
+.box_pas{
+    display: flex;
+    padding: 50px 0;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.box_pas input{
+    width: 300px;
+    height: 30px;
+    direction: rtl;
+    padding: 20px ;
+    outline: none;
+    font-size: 20px;
+}
+.icon_eye {
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon_eye svg {
+    opacity: 0.7;
+    font-size: 20px;
+    color: #2e2e2e;
+}
+.icon_eye:hover svg{
+    opacity: 1;
+}
+.fa-eye-slash{
+    display: none;
+    transition: all .3s ease-in-out;
+    -webkit-transition: all .3s ease-in-out;
+    -moz-transition: all .3s ease-in-out;
+    -ms-transition: all .3s ease-in-out;
+    -o-transition: all .3s ease-in-out;
+}
+.hide .fa-eye{
+    display: none;
+    transition: all .3s ease-in-out;
+    -webkit-transition: all .3s ease-in-out;
+    -moz-transition: all .3s ease-in-out;
+    -ms-transition: all .3s ease-in-out;
+    -o-transition: all .3s ease-in-out;
+}
+.hide .fa-eye-slash{
+    display: block;
+    transition: all .3s ease-in-out;
+    -webkit-transition: all .3s ease-in-out;
+    -moz-transition: all .3s ease-in-out;
+    -ms-transition: all .3s ease-in-out;
+    -o-transition: all .3s ease-in-out;
+}

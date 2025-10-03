@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+.item_click{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+}
+.button_click{
+    position: fixed;
+    width: 200px;
+    height: 80px;
+    background-color: blue;
+    text-align: center;
+    cursor: pointer;
+    line-height: 80px;
+    transition: all 0.3s ease;
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+    opacity: 1;
+    visibility: visible;
+     transition: all 0.3s ease-in-out;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+}
+.button_click a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+    width: 100%;
+    height: 100%;
+}
+.button_click:hover {
+    background-color: #fff;
+    border: 3px solid blue;
+    box-sizing: content-box;
+    /* اینجا به خاطر اینکه باکس سایزنگ حالت داخای داره وقتی که حاور میشه روی عزض بردر عصر میگذازه */
+}
+.button_click:hover a{
+    color: rgb(8, 8, 8);
+    line-height: 80px;
+    font-size: 25px;
+}
+.box_text{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    line-height: 25px;
+    background-color: #55545498;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    pointer-events: none;
+}
+.modal{
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 3px solid blue;
+    background-color: #fff;
+    padding: 20px;
+    width: 700px;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+.box_text.activ{
+    opacity: 1;
+    visibility: visible;
+}
+.box_text h2{
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.box_text p{
+    text-align: justify;
+}
+.box_text button{
+    margin: 10px 0;
+    background-color: blue;
+    padding: 10px;
+    color: #fff;
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    border: none;
+}
+.box_text button:hover{
+    border: 2px solid blue;
+    background-color: #fff;
+    color: blue;
+}
+.clos{
+    cursor: pointer;
+    pointer-events: auto;
+}
+ 

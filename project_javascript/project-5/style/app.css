@@ -1,0 +1,110 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+}
+.menu{
+    position: relative;
+    height: 100%;
+}
+.show{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 0;
+    right:0;
+    z-index: 1000;
+}
+.show img{
+    width: 100%;
+    height: 100%;
+}
+.menu_top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    direction: ltr;
+    position: absolute;
+    transition: all .9s ease-in;
+    top: 500px;
+    transform: translateY(-500%);
+    -webkit-transform: translateY(-500%);
+    -moz-transform: translateY(-500%);
+    -ms-transform: translateY(-500%);
+    -o-transform: translateY(-500%);
+    -webkit-transition: all .9s ease-in;
+    -moz-transition: all .9s ease-in;
+    -ms-transition: all .9s ease-in;
+    -o-transition: all .9s ease-in;
+}
+.menu_top img{
+    width: 50vw;
+    height: 100%;
+}
+.menu_top ul{
+    width: 50vw;
+    height: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+.menu_top ul li{
+    padding: 25px 0px;
+}
+.menu_top ul li a{
+    color: aliceblue;
+    font-size: 80px;
+}
+.show.active{
+    opacity: 0;
+}
+.close {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 0;
+    right:0;
+    opacity: 0;
+    transition: all 0.2s ease-in;
+    -webkit-transition: all 0.2s ease-in;
+    -moz-transition: all 0.2s ease-in;
+    -ms-transition: all 0.2s ease-in;
+    -o-transition: all 0.2s ease-in;
+    
+}
+.close img{
+    width: 100%;
+    height: 100%;
+}
+.close.n{
+    opacity: 1;
+    z-index: 100000;
+}
+.icone{
+    position: relative;
+}
+.menu_top.row{
+    top: 0;
+    transform: translateY(0);
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+}
+.icone .close img {
+    filter: brightness(1) saturate(80%) invert(1);
+    -webkit-filter: brightness(1) saturate(80%) invert(1);
+}
+ /* .icone .close{
+    background: url(../img/close.png) no-repeat center/cover,rgb(165, 165, 17);
+    width: 30px;
+    height: 30px;
+    background-blend-mode: multiply;
+
+ } */
